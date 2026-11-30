@@ -1,5 +1,5 @@
 // Única puerta de entrada al contenido de la web.
-// Si hay un proyecto de Sanity configurado (SANITY_PROJECT_ID), lee de ahí al compilar;
+// Si hay un proyecto de Sanity configurado, lee de ahí al compilar;
 // si no, usa el archivo local src/data/negocio.json (datos de ejemplo).
 import { createClient } from '@sanity/client';
 import datos from '../data/negocio.json';
@@ -65,8 +65,8 @@ export const temas: Record<string, { principal: string; oscuro: string; suave: s
 
 export const estilos = ['clasico', 'moderno', 'editorial'];
 
-const projectId = import.meta.env.SANITY_PROJECT_ID;
-const dataset = import.meta.env.SANITY_DATASET ?? 'production';
+const projectId = import.meta.env.PUBLIC_SANITY_PROJECT_ID ?? 'i30r0omv';
+const dataset = import.meta.env.PUBLIC_SANITY_DATASET ?? 'production';
 
 const consulta = `{
   "negocio": *[_id == "negocio"][0]{nombre, descripcion, tipoNegocio, telefono, email, whatsapp, zona, horario, tema, estilo, instagram, youtube, tiktok, facebook, otraRedNombre, otraRed},
@@ -237,8 +237,10 @@ export function slugEtiqueta(t: string): string {
 }
 
 async function desdeSanity(): Promise<Contenido> {
-  const cliente = createClient({ projectId, dataset, apiVersion: '2025-01-01', useCdn: false });
+  const cliente = createClient({ projectId, dataset, apiVersion: '2026-11-30', useCdn: false });
   const r = await cliente.fetch(consulta);
+  // Si el dataset todavía no tiene el singleton principal, conserva la web visible con el contenido local.
+  if (!r?.negocio) return desdeArchivo();
   // Si falta un apartado en el panel, se usa el de ejemplo para que la web nunca se rompa
   return {
     ...datos,

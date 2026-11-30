@@ -4,7 +4,7 @@ import { visionTool } from '@sanity/vision';
 import { esESLocale } from '@sanity/locale-es-es';
 import { schemaTypes, singletons } from './schemas';
 
-const projectId = process.env.SANITY_STUDIO_PROJECT_ID ?? 'REEMPLAZAR';
+const projectId = process.env.SANITY_STUDIO_PROJECT_ID ?? 'i30r0omv';
 const dataset = process.env.SANITY_STUDIO_DATASET ?? 'production';
 
 // Textos de cada apartado único (una sola ficha cada uno)

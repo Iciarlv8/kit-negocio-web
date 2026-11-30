@@ -1,59 +1,59 @@
 {
-  "_aviso": "NEGOCIO FICTICIO DE EJEMPLO. Todos los datos son inventados para el curso.",
+  "_aviso": "PROYECTO ACADÉMICO. Propuesta de servicio en fase de definición; no representa un negocio activo ni resultados comprobados.",
   "esEjemplo": true,
   "negocio": {
-    "nombre": "Estudio Almendro",
-    "descripcion": "Diseño y mantenimiento de jardines y terrazas pequeñas en Madrid.",
-    "tipoNegocio": "HomeAndConstructionBusiness",
-    "telefono": "600 000 000",
-    "email": "hola@ejemplo.invalid",
-    "whatsapp": "34600000000",
-    "zona": "Madrid capital y zona norte",
-    "horario": "Lunes a viernes de 9:30 a 19:00",
+    "nombre": "Marketing local para bienestar y belleza",
+    "descripcion": "Propuesta académica de marketing para negocios de bienestar y belleza en Madrid.",
+    "tipoNegocio": "ProfessionalService",
+    "telefono": "",
+    "email": "",
+    "whatsapp": "",
+    "zona": "Madrid",
+    "horario": "",
     "instagram": "",
     "youtube": "",
     "tiktok": "",
     "facebook": "",
     "otraRedNombre": "",
     "otraRed": "",
-    "tema": "verde",
-    "estilo": "clasico"
+    "tema": "terracota",
+    "estilo": "editorial"
   },
   "portada": {
-    "titular": "Una terraza o un jardín que da gusto usar todo el año",
-    "presentacion": "Diseñamos y cuidamos espacios exteriores pequeños para viviendas y comunidades de vecinos. Te explicamos cada paso y el presupuesto antes de empezar.",
-    "textoBoton": "Pide presupuesto",
-    "imagen": "/img-portada.svg",
-    "alt": "Imagen de ejemplo"
+    "titular": "Una propuesta de marketing local para bienestar y belleza",
+    "presentacion": "Proyecto académico para explorar cómo las redes sociales, el SEO local y las colaboraciones pueden ayudar a negocios de bienestar y belleza de Madrid a ganar visibilidad. La necesidad y el alcance del servicio todavía están por validar.",
+    "textoBoton": "",
+    "imagen": "",
+    "alt": ""
   },
   "servicios": [
     {
       "orden": 1,
-      "nombre": "Diseño de terraza",
-      "descripcion": "Visita, propuesta de plantas y distribución, y lista de compra ajustada a tu presupuesto.",
-      "precio": "Desde 150 €"
+      "nombre": "Gestión de redes sociales",
+      "descripcion": "Propuesta de apoyo en planificación y gestión de contenidos. La experiencia en redes se declara a partir de un portfolio personal; el alcance concreto está por definir.",
+      "precio": "Por definir"
     },
     {
       "orden": 2,
-      "nombre": "Mantenimiento mensual",
-      "descripcion": "Poda, riego, abonado y revisión de plagas, con visita fija cada mes.",
-      "precio": "Desde 60 € al mes"
+      "nombre": "SEO local",
+      "descripcion": "Línea de trabajo propuesta para mejorar la presencia local en buscadores. La persona declara no tener experiencia en SEO; requiere formación o apoyo especializado antes de ofrecerse como servicio.",
+      "precio": "Por definir"
     },
     {
       "orden": 3,
-      "nombre": "Jardines de comunidad",
-      "descripcion": "Plan de cuidado anual para zonas comunes, con informe de cada visita.",
-      "precio": "Solicita presupuesto"
+      "nombre": "Colaboraciones locales",
+      "descripcion": "Hipótesis de servicio: identificar colaboradores o patrocinios adecuados y coordinar propuestas. Falta validar si los negocios lo necesitan y definir el proceso.",
+      "precio": "Por definir"
     }
   ],
   "sobre": {
     "mostrar": true,
-    "titulo": "Quiénes somos",
-    "texto": "Somos un estudio pequeño de jardinería. Trabajamos en persona, vamos a ver tu espacio y proponemos solo lo que de verdad necesita.",
+    "titulo": "Un proyecto académico en fase de definición",
+    "texto": "La propuesta se dirige a negocios de bienestar y belleza de Madrid. Combina una experiencia declarada en redes sociales con dos líneas aún por validar: SEO local y coordinación de colaboraciones. No se presenta como una agencia en funcionamiento.",
     "puntos": [
-      "Ciclo formativo en jardinería y floristería",
-      "Atendemos Madrid capital y zona norte",
-      "Presupuesto por escrito antes de empezar"
+      "Ámbito elegido: Madrid",
+      "Público provisional: negocios de bienestar y belleza",
+      "Demanda, alcance y capacidad de ejecución pendientes de validar"
     ]
   },
   "resenas": {
@@ -62,58 +62,26 @@
     "texto": "Valoraciones verificables en nuestros perfiles públicos.",
     "urlDejarResena": "",
     "textoBotonResena": "Dejar una reseña",
-    "perfiles": [
-      {
-        "plataforma": "Google Maps",
-        "nombrePersonalizado": "",
-        "url": "https://www.google.com/maps",
-        "nota": "4,9 / 5",
-        "total": "24 reseñas (ejemplo)"
-      },
-      {
-        "plataforma": "ProvenExpert",
-        "nombrePersonalizado": "",
-        "url": "https://www.provenexpert.com/es-es/",
-        "nota": "4,9 / 5",
-        "total": "Perfil verificado (ejemplo)"
-      }
-    ],
-    "lista": [
-      {
-        "autor": "Marta G. (ejemplo)",
-        "detalleAutor": "Diseño de terraza en Chamberí",
-        "estrellas": 5,
-        "texto": "Vinieron a medir la orientación, nos propusieron plantas que aguantan el sol de tarde y dejaron el riego automático instalado en un día.",
-        "fecha": "Octubre 2026",
-        "fuente": "Google Maps",
-        "fuentePersonalizada": "",
-        "urlFuente": ""
-      },
-      {
-        "autor": "Comunidad C/ Alcalá (ejemplo)",
-        "detalleAutor": "Mantenimiento mensual en Madrid",
-        "estrellas": 5,
-        "texto": "Puntuales cada mes y con informe claro de lo que podan o revisan en el jardín comunitario.",
-        "fecha": "Septiembre 2026",
-        "fuente": "ProvenExpert",
-        "fuentePersonalizada": "",
-        "urlFuente": ""
-      }
-    ]
+    "perfiles": [],
+    "lista": []
   },
   "preguntas": [
     {
-      "pregunta": "¿Hacéis visita previa?",
-      "respuesta": "Sí. Vamos a ver el espacio y después te enviamos el presupuesto por escrito."
+      "pregunta": "¿A qué negocios se dirige la propuesta?",
+      "respuesta": "A negocios de bienestar y belleza de Madrid. El subsegmento todavía no está elegido; Pilates se ha usado solo como ejemplo provisional."
     },
     {
-      "pregunta": "¿Qué zona cubrís?",
-      "respuesta": "Madrid capital y zona norte. Si estás fuera, escríbenos y lo valoramos."
+      "pregunta": "¿Es un servicio ya disponible?",
+      "respuesta": "No. Es una propuesta académica; la demanda, el alcance, la capacidad de ejecución y los resultados están pendientes de validación."
+    },
+    {
+      "pregunta": "¿Qué incluye la idea de colaboraciones?",
+      "respuesta": "La hipótesis es ayudar a buscar colaboradores o patrocinios adecuados y coordinar propuestas. El proceso y el interés de los negocios aún no se han comprobado."
     }
   ],
   "contacto": {
-    "texto": "Cuéntanos qué necesitas y te respondemos en cuanto podamos.",
-    "mostrarFormulario": true
+    "texto": "Esta página presenta una propuesta académica y no recibe solicitudes de contratación.",
+    "mostrarFormulario": false
   },
   "newsletter": {
     "mostrar": false,
@@ -135,18 +103,26 @@
     "texto": "Elige el día, la duración y una hora libre. Te confirmamos la reserva enseguida.",
     "textoBoton": "Reservar",
     "consentimiento": "Acepto que guardéis mis datos para gestionar la reserva.",
-    "duraciones": [60],
+    "duraciones": [
+      60
+    ],
     "precioPorHora": 0,
     "horaInicio": "09:00",
     "horaFin": "18:00",
-    "dias": [1, 2, 3, 4, 5],
+    "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
     "antelacionHoras": 24,
     "diasMaximos": 60
   },
   "buscadores": {
-    "titulo": "Jardinería y terrazas en Madrid | Estudio Almendro",
-    "descripcion": "Diseño y mantenimiento de terrazas y jardines pequeños en Madrid. Pide presupuesto sin compromiso.",
-    "publicarLlmsTxt": true,
+    "titulo": "Propuesta académica de marketing local | Bienestar y belleza en Madrid",
+    "descripcion": "Proyecto académico sobre una propuesta de redes sociales, SEO local y colaboraciones para negocios de bienestar y belleza en Madrid.",
+    "publicarLlmsTxt": false,
     "searchConsole": "",
     "ga4": "",
     "gtm": "",
@@ -154,258 +130,43 @@
     "imagenCompartir": ""
   },
   "legal": {
-    "titular": "Nombre o razón social (ejemplo)",
-    "nif": "00000000X (ejemplo)",
-    "domicilio": "Calle Ejemplo 1, Madrid",
-    "plazoConservacion": "durante el tiempo necesario para atender tu consulta",
+    "titular": "",
+    "nif": "",
+    "domicilio": "",
+    "plazoConservacion": "",
     "tipoVenta": "fisica",
-    "plazoEntrega": "3 a 5 días laborables (ejemplo)",
-    "devoluciones": "14 días naturales desde la recepción, con el producto sin usar (ejemplo)"
+    "plazoEntrega": "",
+    "devoluciones": ""
   },
   "blog": {
     "mostrar": false,
     "titulo": "Blog",
-    "introduccion": "Consejos prácticos para cuidar tu terraza o tu jardín.",
+    "introduccion": "",
     "comentarios": false,
     "cusdisId": "",
-    "entradas": [
-      {
-        "slug": "que-plantas-aguantan-el-sol-de-madrid",
-        "titulo": "Qué plantas aguantan el sol de Madrid en una terraza",
-        "fecha": "2026-09-15",
-        "categoria": "Terrazas",
-        "resumen": "Cinco plantas resistentes al calor y al viento, y cómo regarlas sin pasarte.",
-        "respuestaDirecta": "En una terraza al sur en Madrid funcionan mejor las plantas mediterráneas en macetas grandes de al menos 30 litros (romero, lavanda, adelfa o olivo enano), regando a primera o última hora solo cuando el sustrato esté seco a un dedo de profundidad.",
-        "imagen": "/img-portada.svg",
-        "alt": "Imagen de ejemplo",
-        "galeria": [],
-        "autor": "Estudio Almendro",
-        "autorRol": "Especialistas en jardinería y terrazas en Madrid",
-        "actualizada": "2026-10-01",
-        "etiquetas": [
-          "terrazas",
-          "plantas",
-          "sol"
-        ],
-        "faqs": [
-          {
-            "pregunta": "¿Qué planta resiste mejor el sol directo en Madrid?",
-            "respuesta": "El romero y la lavanda aguantan bien el sol y el viento, siempre que estén en macetas grandes."
-          },
-          {
-            "pregunta": "¿Cada cuánto hay que regar una terraza orientada al sur?",
-            "respuesta": "En verano, a primera o última hora y cuando la tierra esté seca a un dedo de profundidad."
-          }
-        ],
-        "comentarios": "heredar",
-        "seoTitulo": "",
-        "seoDescripcion": "",
-        "noindex": false,
-        "cuerpo": [
-          "En una terraza orientada al sur, el problema no es solo el sol: es el calor que acumula el suelo y el viento.",
-          "Las plantas aromáticas, como el romero o la lavanda, aguantan bien. Elige macetas grandes: se secan más despacio.",
-          "Riega a primera o última hora y comprueba la tierra con el dedo antes de volver a regar."
-        ]
-      },
-      {
-        "slug": "cuando-podar-en-otono",
-        "titulo": "Cuándo podar en otoño (y cuándo esperar)",
-        "fecha": "2026-10-05",
-        "categoria": "Mantenimiento",
-        "resumen": "No todo se poda ahora: una guía corta para no cortar a destiempo.",
-        "respuestaDirecta": "En otoño solo conviene retirar ramas secas, enfermas o dañadas. La poda de formación y de arbustos que florecen en primavera debe esperar al final del invierno para no eliminar las yemas florales ni exponer los cortes a las heladas.",
-        "imagen": "",
-        "alt": "",
-        "galeria": [],
-        "autor": "",
-        "autorRol": "",
-        "actualizada": "",
-        "etiquetas": [
-          "poda"
-        ],
-        "faqs": [],
-        "comentarios": "heredar",
-        "seoTitulo": "",
-        "seoDescripcion": "",
-        "noindex": false,
-        "cuerpo": [
-          "Muchas plantas florecen sobre la madera del año anterior; si podas ahora, pierdes la flor de primavera.",
-          "Retira solo lo seco o enfermo y deja la poda de formación para el final del invierno."
-        ]
-      }
-    ]
+    "entradas": []
   },
   "catalogo": {
     "mostrar": false,
     "titulo": "Catálogo",
-    "introduccion": "Plantas, macetas y accesorios que usamos en nuestros proyectos.",
+    "introduccion": "",
     "textoBoton": "Consultar",
     "tienda": false,
     "textoBotonPago": "Comprar",
-    "categorias": [
-      {
-        "slug": "plantas",
-        "nombre": "Plantas",
-        "descripcion": "Plantas resistentes para terraza y jardín.",
-        "orden": 1,
-        "imagen": "",
-        "alt": ""
-      },
-      {
-        "slug": "macetas",
-        "nombre": "Macetas y jardineras",
-        "descripcion": "Recipientes grandes que retienen la humedad.",
-        "orden": 2,
-        "imagen": "",
-        "alt": ""
-      }
-    ],
-    "productos": [
-      {
-        "slug": "romero-en-maceta",
-        "nombre": "Romero en maceta",
-        "categoria": "plantas",
-        "resumen": "Aromática resistente al sol y al viento.",
-        "imagen": "/img-portada.svg",
-        "alt": "Imagen de ejemplo",
-        "precio": 12,
-        "precioTexto": "",
-        "disponible": true,
-        "destacado": true,
-        "orden": 1,
-        "creado": "2026-10-01T10:00:00Z",
-        "descripcion": [
-          "Maceta de 20 cm con romero listo para plantar.",
-          "Necesita sol directo y poco riego."
-        ]
-      },
-      {
-        "slug": "lavanda",
-        "nombre": "Lavanda",
-        "categoria": "plantas",
-        "resumen": "Flor morada que atrae polinizadores.",
-        "imagen": "",
-        "alt": "",
-        "precio": 9.5,
-        "precioTexto": "",
-        "disponible": true,
-        "destacado": true,
-        "orden": 2,
-        "creado": "2026-10-02T10:00:00Z",
-        "descripcion": [
-          "Ideal para borduras y macetas soleadas."
-        ]
-      },
-      {
-        "slug": "jardinera-de-barro",
-        "nombre": "Jardinera de barro",
-        "categoria": "macetas",
-        "resumen": "60 cm, con drenaje y platillo.",
-        "imagen": "",
-        "alt": "",
-        "precio": null,
-        "precioTexto": "Desde 35 €",
-        "disponible": true,
-        "destacado": false,
-        "orden": 1,
-        "creado": "2026-10-03T10:00:00Z",
-        "descripcion": [
-          "Barro cocido artesanal. Consulta medidas y colores."
-        ]
-      },
-      {
-        "slug": "maceta-grande",
-        "nombre": "Maceta grande de fibra",
-        "categoria": "macetas",
-        "resumen": "Ligera y resistente a las heladas.",
-        "imagen": "",
-        "alt": "",
-        "precio": 48,
-        "precioTexto": "",
-        "disponible": false,
-        "destacado": false,
-        "orden": 2,
-        "creado": "2026-10-04T10:00:00Z",
-        "descripcion": [
-          "Agotada de momento; pregúntanos por la próxima reposición."
-        ]
-      }
-    ]
+    "categorias": [],
+    "productos": []
   },
   "enlaces": {
     "mostrar": false,
-    "titulo": "Estudio Almendro",
-    "bio": "Diseño y mantenimiento de terrazas y jardines pequeños en Madrid.",
+    "titulo": "Marketing local para bienestar y belleza",
+    "bio": "Propuesta académica de marketing para negocios de bienestar y belleza en Madrid.",
     "imagen": "",
     "alt": "",
-    "botones": [
-      {
-        "etiqueta": "Pide presupuesto para tu terraza",
-        "url": "/#contacto",
-        "destacado": true
-      },
-      {
-        "etiqueta": "Consejos en el blog",
-        "url": "/blog",
-        "destacado": false
-      }
-    ],
-    "mostrarWhatsapp": true,
-    "mostrarUltimasEntradas": true,
-    "mostrarRedes": true,
+    "botones": [],
+    "mostrarWhatsapp": false,
+    "mostrarUltimasEntradas": false,
+    "mostrarRedes": false,
     "noindex": false
   },
-  "paginas": [
-    {
-      "slug": "quienes-somos",
-      "titulo": "Quiénes somos",
-      "tipo": "pagina",
-      "subtitulo": "Un estudio pequeño de jardinería en Madrid que trabaja en persona y con presupuesto cerrado.",
-      "imagen": "",
-      "alt": "",
-      "mostrar": false,
-      "mostrarEnMenu": true,
-      "orden": 1,
-      "textoMenu": "Quiénes somos",
-      "mostrarContacto": true,
-      "textoBotonContacto": "",
-      "mostrarNewsletter": false,
-      "seoTitulo": "",
-      "seoDescripcion": "",
-      "noindex": false,
-      "faqs": [],
-      "cuerpo": [
-        "Trabajamos directamente contigo desde la visita inicial hasta el mantenimiento mensual, proponiendo plantas adaptadas a la orientación real de tu terraza.",
-        "Antes de empezar entregamos siempre una lista clara de tareas, plantas y presupuesto por escrito."
-      ]
-    },
-    {
-      "slug": "campana-terrazas",
-      "titulo": "Puesta a punto de terrazas en Madrid",
-      "tipo": "landing",
-      "subtitulo": "Visita de valoración, propuesta de plantas resistentes y presupuesto por escrito en 48 horas.",
-      "imagen": "/img-portada.svg",
-      "alt": "Imagen de ejemplo",
-      "mostrar": false,
-      "mostrarEnMenu": false,
-      "orden": 2,
-      "textoMenu": "",
-      "mostrarContacto": true,
-      "textoBotonContacto": "Solicitar visita de valoración",
-      "mostrarNewsletter": false,
-      "seoTitulo": "",
-      "seoDescripcion": "",
-      "noindex": false,
-      "faqs": [
-        {
-          "pregunta": "¿Cuánto dura la visita inicial?",
-          "respuesta": "Alrededor de 30 minutos para medir orientación, sol y tomas de agua."
-        }
-      ],
-      "cuerpo": [
-        "Si tu terraza se seca cada verano o no sabes qué macetas elegir, preparamos un plan sencillo adaptado al sol y al viento de tu vivienda.",
-        "Trabajamos en Madrid capital y zona norte, sin compromiso hasta aprobar el presupuesto."
-      ]
-    }
-  ]
+  "paginas": []
 }
