@@ -1,0 +1,134 @@
+/* Minimalismo de lujo moderno: composicion ordenada, aire y acentos oliva discretos. */
+[data-estilo="arquitectonico"] body {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: "Manrope", sans-serif;
+}
+
+[data-estilo="arquitectonico"] h1,
+[data-estilo="arquitectonico"] h2,
+[data-estilo="arquitectonico"] h3,
+[data-estilo="arquitectonico"] .marca {
+  color: var(--oscuro);
+  font-family: "Canela", "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -.015em;
+}
+
+[data-estilo="arquitectonico"] h1 { font-size: clamp(2.35rem, 4.5vw, 3.8rem); line-height: 1.08; }
+[data-estilo="arquitectonico"] h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.15; }
+[data-estilo="arquitectonico"] ::selection { background: var(--principal); color: #fff; }
+[data-estilo="arquitectonico"] :focus-visible { outline-color: var(--principal); }
+
+[data-estilo="arquitectonico"] header {
+  background: var(--fondo);
+  border-bottom: 1px solid color-mix(in srgb, var(--principal) 22%, transparent);
+}
+[data-estilo="arquitectonico"] header .contenedor {
+  max-width: 76rem;
+  min-height: 5.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+[data-estilo="arquitectonico"] .marca { font-size: 1.45rem; }
+[data-estilo="arquitectonico"] header nav a {
+  color: var(--oscuro);
+  font-size: .82rem;
+  margin-right: 1.25rem;
+  text-decoration: none;
+}
+[data-estilo="arquitectonico"] header nav a:hover { color: var(--principal); }
+
+[data-estilo="arquitectonico"] section { padding: clamp(4rem, 7vw, 6rem) 0; }
+[data-estilo="arquitectonico"] section > .contenedor > h2 {
+  max-width: 22ch;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--principal) 25%, transparent);
+  margin-bottom: 2.5rem;
+}
+[data-estilo="arquitectonico"] .portada {
+  background: var(--fondo);
+  padding: clamp(3.5rem, 8vw, 7rem) 0;
+}
+[data-estilo="arquitectonico"] .portada .contenedor {
+  max-width: 76rem;
+  column-gap: clamp(2rem, 6vw, 6rem);
+  row-gap: 2rem;
+}
+[data-estilo="arquitectonico"] .portada.portada-simple .contenedor {
+  max-width: 62rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+[data-estilo="arquitectonico"] .portada p { max-width: 38rem; font-size: 1.05rem; line-height: 1.8; }
+[data-estilo="arquitectonico"] .portada img {
+  aspect-ratio: 4 / 3;
+  border-radius: .15rem;
+  object-fit: cover;
+}
+[data-estilo="arquitectonico"] .alt {
+  background: var(--suave);
+  border-block: 1px solid color-mix(in srgb, var(--principal) 18%, transparent);
+}
+
+[data-estilo="arquitectonico"] .boton {
+  border: 1px solid var(--principal);
+  border-radius: .2rem;
+  background: var(--principal);
+  color: #fff;
+  font-size: .9rem;
+  letter-spacing: .02em;
+  padding: .7rem 1.15rem;
+  text-transform: none;
+}
+[data-estilo="arquitectonico"] .boton:hover { filter: brightness(.94); }
+[data-estilo="arquitectonico"] .boton.secundario {
+  background: transparent;
+  color: var(--oscuro);
+  border-color: color-mix(in srgb, var(--principal) 38%, transparent);
+}
+[data-estilo="arquitectonico"] .tarjetas {
+  gap: 1.5rem;
+  border-top: 1px solid color-mix(in srgb, var(--principal) 22%, transparent);
+}
+[data-estilo="arquitectonico"] .tarjeta {
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--principal) 22%, transparent);
+  border-radius: 0;
+  padding: 1.5rem 1rem 1.5rem 0;
+}
+[data-estilo="arquitectonico"] .entrada { border: 0; border-radius: 0; }
+[data-estilo="arquitectonico"] .entrada .cuerpo { padding: 1rem 0; }
+[data-estilo="arquitectonico"] .entrada img,
+[data-estilo="arquitectonico"] .articulo img,
+[data-estilo="arquitectonico"] .texto-libre img,
+[data-estilo="arquitectonico"] .galeria img { border-radius: .15rem; }
+[data-estilo="arquitectonico"] input:not([type=checkbox]),
+[data-estilo="arquitectonico"] textarea {
+  border-color: color-mix(in srgb, var(--principal) 35%, transparent);
+  border-radius: .2rem;
+  background: var(--fondo);
+}
+[data-estilo="arquitectonico"] details { border-color: color-mix(in srgb, var(--principal) 25%, transparent); }
+[data-estilo="arquitectonico"] footer {
+  background: var(--fondo);
+  border-top: 1px solid color-mix(in srgb, var(--principal) 24%, transparent);
+  color: var(--texto);
+  padding: 3.5rem 0;
+}
+[data-estilo="arquitectonico"] footer a { color: var(--texto); }
+[data-estilo="arquitectonico"] .pie-titulo {
+  color: var(--principal);
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+[data-estilo="arquitectonico"] .compartir-btn {
+  border-radius: .2rem;
+  border-color: color-mix(in srgb, var(--principal) 38%, transparent);
+  color: var(--oscuro);
+}
+
+@media (max-width: 47.99rem) {
+  [data-estilo="arquitectonico"] header .contenedor { justify-content: center; }
+  [data-estilo="arquitectonico"] header nav { text-align: center; }
+  [data-estilo="arquitectonico"] header nav a { display: inline-block; margin: .35rem .5rem; }
+}

@@ -1,7 +1,7 @@
-:root { --principal: #2f842b; --oscuro: #1b3a1a; --suave: #f0f7ec; --texto: #222; }
+:root { --principal: #2f842b; --oscuro: #1b3a1a; --suave: #f0f7ec; --fondo: #fff; --texto: #222; --acento: #b98d45; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--texto); overflow-wrap: anywhere; }
+body { margin: 0; font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--texto); background: var(--fondo); overflow-wrap: anywhere; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--principal); }
 .contenedor { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
@@ -25,6 +25,12 @@ header nav a { margin-right: 1rem; text-decoration: none; }
 .tarjetas { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .tarjeta { border: 1px solid #e0e0e0; border-radius: .75rem; padding: 1.25rem; }
 .tarjeta h3 { margin-top: 0; }
+.servicio-imagen { width: calc(100% + 2.5rem); max-width: none; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin: -1.25rem -1.25rem 1.25rem; }
+.sobre-contenido { display: grid; gap: 2rem; align-items: center; grid-template-columns: minmax(0, 1fr); }
+.sobre-contenido img, .inspiracion-visual img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.inspiracion-visual { margin-top: 2rem; max-width: 38rem; }
+.inspiracion-visual p { font-size: .9rem; color: #555; margin: .4rem 0 0; }
+@media (min-width: 48rem) { .sobre-contenido { grid-template-columns: minmax(0, 1.2fr) minmax(16rem, .8fr); } }
 .precio { font-weight: 700; color: var(--principal); margin-bottom: 0; }
 .alt { background: var(--suave); }
 details { border-bottom: 1px solid #ddd; padding: .75rem 0; }

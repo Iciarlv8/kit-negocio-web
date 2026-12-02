@@ -112,17 +112,18 @@ const negocio = defineType({
     texto('otraRedNombre', 'Otra red: nombre (LinkedIn, Pinterest…)'),
     url('otraRed', 'Otra red: enlace'),
     defineField({
-      name: 'tema', title: 'Colores de la web', type: 'string', initialValue: 'verde',
-      options: { list: [{ title: 'Verde', value: 'verde' }, { title: 'Azul', value: 'azul' }, { title: 'Terracota', value: 'terracota' }], layout: 'radio' },
+      name: 'tema', title: 'Colores de la web', type: 'string', initialValue: 'oliva',
+      options: { list: [{ title: 'Verde', value: 'verde' }, { title: 'Azul', value: 'azul' }, { title: 'Terracota', value: 'terracota' }, { title: 'Gris oscuro', value: 'gris-oscuro' }, { title: 'Verde oliva (Olive Green)', value: 'oliva' }], layout: 'radio' },
     }),
     defineField({
-      name: 'estilo', title: 'Estilo de la web', type: 'string', initialValue: 'clasico',
+      name: 'estilo', title: 'Estilo de la web', type: 'string', initialValue: 'arquitectonico',
       description: 'Cambia el diseño completo (tipografía, formas y animaciones). Se combina con los colores.',
       options: {
         list: [
           { title: 'Clásico: sobrio y sin animaciones', value: 'clasico' },
           { title: 'Moderno: titulares grandes, sombras y animaciones suaves', value: 'moderno' },
           { title: 'Editorial: elegante, mucho espacio y tipografía con serifa', value: 'editorial' },
+          { title: 'Minimalismo de lujo moderno', value: 'arquitectonico' },
         ],
         layout: 'radio',
       },

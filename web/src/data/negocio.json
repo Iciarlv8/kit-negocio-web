@@ -2,8 +2,8 @@
   "_aviso": "PROYECTO ACADÉMICO. Propuesta de servicio en fase de definición; no representa un negocio activo ni resultados comprobados.",
   "esEjemplo": true,
   "negocio": {
-    "nombre": "Marketing local para bienestar y belleza",
-    "descripcion": "Propuesta académica de marketing para negocios de bienestar y belleza en Madrid.",
+    "nombre": "Community manager para bienestar y belleza",
+    "descripcion": "Propuesta académica de agencia de community management para negocios de bienestar y belleza en Madrid.",
     "tipoNegocio": "ProfessionalService",
     "telefono": "",
     "email": "",
@@ -16,44 +16,44 @@
     "facebook": "",
     "otraRedNombre": "",
     "otraRed": "",
-    "tema": "terracota",
-    "estilo": "editorial"
+    "tema": "oliva",
+    "estilo": "arquitectonico"
   },
   "portada": {
-    "titular": "Una propuesta de marketing local para bienestar y belleza",
-    "presentacion": "Proyecto académico para explorar cómo las redes sociales, el SEO local y las colaboraciones pueden ayudar a negocios de bienestar y belleza de Madrid a ganar visibilidad. La necesidad y el alcance del servicio todavía están por validar.",
+    "titular": "Gestión de redes sociales para bienestar y belleza",
+    "presentacion": "Una propuesta de agencia de community management para negocios de bienestar y belleza en Madrid. Incluye planificación de contenidos, creación de publicaciones y gestión de la comunidad; el alcance concreto está por definir.",
     "textoBoton": "",
-    "imagen": "",
-    "alt": ""
+    "imagen": "/imagenes/escena-2.webp",
+    "alt": "Mujer trabajando con su portátil en un espacio de trabajo cálido"
   },
   "servicios": [
     {
       "orden": 1,
-      "nombre": "Gestión de redes sociales",
-      "descripcion": "Propuesta de apoyo en planificación y gestión de contenidos. La experiencia en redes se declara a partir de un portfolio personal; el alcance concreto está por definir.",
+      "nombre": "Plan de contenidos",
+      "descripcion": "Organización de temas y publicaciones para que la comunicación del negocio tenga un rumbo claro. La frecuencia y los canales se definirían con cada proyecto.",
       "precio": "Por definir"
     },
     {
       "orden": 2,
-      "nombre": "SEO local",
-      "descripcion": "Línea de trabajo propuesta para mejorar la presencia local en buscadores. La persona declara no tener experiencia en SEO; requiere formación o apoyo especializado antes de ofrecerse como servicio.",
+      "nombre": "Creación de publicaciones",
+      "descripcion": "Propuesta de creación de textos y piezas visuales para redes, adaptadas a la identidad y los servicios del negocio. Los formatos incluidos están por definir.",
       "precio": "Por definir"
     },
     {
       "orden": 3,
-      "nombre": "Colaboraciones locales",
-      "descripcion": "Hipótesis de servicio: identificar colaboradores o patrocinios adecuados y coordinar propuestas. Falta validar si los negocios lo necesitan y definir el proceso.",
+      "nombre": "Gestión de comunidad",
+      "descripcion": "Propuesta de apoyo para organizar respuestas e interacción en redes sociales. Los horarios y límites de atención se acordarían antes de cada proyecto.",
       "precio": "Por definir"
     }
   ],
   "sobre": {
     "mostrar": true,
-    "titulo": "Un proyecto académico en fase de definición",
-    "texto": "La propuesta se dirige a negocios de bienestar y belleza de Madrid. Combina una experiencia declarada en redes sociales con dos líneas aún por validar: SEO local y coordinación de colaboraciones. No se presenta como una agencia en funcionamiento.",
+    "titulo": "Una propuesta de agencia en fase de definición",
+    "texto": "El proyecto plantea un servicio de community management para negocios de bienestar y belleza en Madrid. La oferta, los procesos y la capacidad de atención todavía se están definiendo; esta web presenta el concepto, no una agencia en funcionamiento.",
     "puntos": [
-      "Ámbito elegido: Madrid",
+      "Ámbito propuesto: Madrid",
       "Público provisional: negocios de bienestar y belleza",
-      "Demanda, alcance y capacidad de ejecución pendientes de validar"
+      "Servicios, demanda y capacidad de ejecución pendientes de validar"
     ]
   },
   "resenas": {
@@ -67,20 +67,20 @@
   },
   "preguntas": [
     {
-      "pregunta": "¿A qué negocios se dirige la propuesta?",
-      "respuesta": "A negocios de bienestar y belleza de Madrid. El subsegmento todavía no está elegido; Pilates se ha usado solo como ejemplo provisional."
+      "pregunta": "¿Para quién está pensada esta propuesta?",
+      "respuesta": "Para negocios de bienestar y belleza de Madrid que quieran organizar mejor sus contenidos en redes sociales. El público y el alcance siguen en fase de validación."
     },
     {
-      "pregunta": "¿Es un servicio ya disponible?",
-      "respuesta": "No. Es una propuesta académica; la demanda, el alcance, la capacidad de ejecución y los resultados están pendientes de validación."
+      "pregunta": "¿Qué incluiría el servicio de community management?",
+      "respuesta": "La propuesta contempla planificar contenidos, preparar publicaciones y apoyar la gestión de la comunidad. Canales, frecuencia, tareas y tiempos de respuesta están por definir."
     },
     {
-      "pregunta": "¿Qué incluye la idea de colaboraciones?",
-      "respuesta": "La hipótesis es ayudar a buscar colaboradores o patrocinios adecuados y coordinar propuestas. El proceso y el interés de los negocios aún no se han comprobado."
+      "pregunta": "¿Se puede contratar ahora?",
+      "respuesta": "No. Es un proyecto académico en fase de definición y todavía no acepta clientes ni solicitudes de contratación."
     }
   ],
   "contacto": {
-    "texto": "Esta página presenta una propuesta académica y no recibe solicitudes de contratación.",
+    "texto": "Esta web presenta el concepto académico de una agencia. El servicio aún no está disponible y este formulario no recibe solicitudes de contratación.",
     "mostrarFormulario": false
   },
   "newsletter": {
@@ -120,8 +120,8 @@
     "diasMaximos": 60
   },
   "buscadores": {
-    "titulo": "Propuesta académica de marketing local | Bienestar y belleza en Madrid",
-    "descripcion": "Proyecto académico sobre una propuesta de redes sociales, SEO local y colaboraciones para negocios de bienestar y belleza en Madrid.",
+    "titulo": "Community manager para bienestar y belleza en Madrid",
+    "descripcion": "Concepto académico de agencia de community management: planificación, publicaciones y gestión de comunidad para negocios de bienestar y belleza en Madrid.",
     "publicarLlmsTxt": false,
     "searchConsole": "",
     "ga4": "",
@@ -158,8 +158,8 @@
   },
   "enlaces": {
     "mostrar": false,
-    "titulo": "Marketing local para bienestar y belleza",
-    "bio": "Propuesta académica de marketing para negocios de bienestar y belleza en Madrid.",
+    "titulo": "Community manager para bienestar y belleza",
+    "bio": "Propuesta académica de agencia de community management para negocios de bienestar y belleza en Madrid.",
     "imagen": "",
     "alt": "",
     "botones": [],

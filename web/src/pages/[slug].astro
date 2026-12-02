@@ -12,6 +12,7 @@ export async function getStaticPaths() {
 const c = await getContenido();
 const { pagina: p } = Astro.props;
 const esLanding = p.tipo === 'landing';
+const imagenPagina = p.imagen || '/imagenes/escena-5.webp';
 const wa = c.negocio.whatsapp
   ? `https://wa.me/${c.negocio.whatsapp}?text=${encodeURIComponent(`Hola, escribo desde ${p.titulo}`)}`
   : null;
@@ -30,15 +31,15 @@ const faqJson = p.faqs.length > 0
 <BaseLayout
   titulo={p.seoTitulo || `${p.titulo} | ${c.negocio.nombre}`}
   descripcion={p.seoDescripcion || p.subtitulo || c.buscadores.descripcion}
-  imagen={p.imagen}
-  imagenAlt={p.alt}
+  imagen={imagenPagina}
+  imagenAlt={p.alt || 'Libros y una vela en un espacio de inspiración'}
   noindex={p.noindex}
 >
   {faqJson && <script slot="head" type="application/ld+json" set:html={faqJson}></script>}
 
   {esLanding ? (
     <>
-      <section class={`portada${p.imagen ? '' : ' portada-simple'}`}>
+      <section class="portada">
         <div class="contenedor">
           <div>
             <h1>{p.titulo}</h1>
@@ -50,7 +51,7 @@ const faqJson = p.faqs.length > 0
               </div>
             )}
           </div>
-          {p.imagen && <img src={p.imagen} alt={p.alt ?? ''} width="800" height="600" />}
+          <img src={imagenPagina} alt={p.alt || 'Libros y una vela en un espacio de inspiración'} width="800" height="600" />
         </div>
       </section>
       {(p.cuerpoHtml || p.faqs.length > 0) && (
@@ -74,7 +75,7 @@ const faqJson = p.faqs.length > 0
     <article class="articulo">
       <h1>{p.titulo}</h1>
       {p.subtitulo && <p class="pagina-subtitulo">{p.subtitulo}</p>}
-      {p.imagen && <img src={p.imagen} alt={p.alt ?? ''} width="800" height="450" />}
+      <img src={imagenPagina} alt={p.alt || 'Libros y una vela en un espacio de inspiración'} width="800" height="450" />
       {p.cuerpoHtml && <div class="texto-libre" set:html={p.cuerpoHtml} />}
       {p.faqs.length > 0 && (
         <section class="faqs-entrada">

@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import '../styles/moderno.css';
 import '../styles/editorial.css';
+import '../styles/arquitectonico.css';
 import { getContenido, temas, estilos } from '../lib/contenido';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -43,10 +44,15 @@ const gtm = valido(c.buscadores.gtm, /^GTM-[A-Z0-9]{4,15}$/);
 const pixel = valido(c.buscadores.metaPixel, /^\d{8,20}$/);
 ---
 <!doctype html>
-<html lang="es" data-estilo={estilo} style={`--principal:${t.principal};--oscuro:${t.oscuro};--suave:${t.suave}`}>
+<html lang="es" data-estilo={estilo} style={`--principal:${t.principal};--oscuro:${t.oscuro};--suave:${t.suave};--fondo:${t.fondo};--texto:${t.texto};--acento:${t.acento}`}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {(estilo === 'editorial' || estilo === 'arquitectonico') && <>
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+      <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    </>}
     <title>{titulo}</title>
     <meta name="description" content={descripcion} />
     {noindex && <meta name="robots" content="noindex" />}

@@ -57,13 +57,15 @@ export type Contenido = Omit<typeof datos, 'blog' | 'catalogo' | 'paginas' | 'en
 
 const RUTAS_RESERVADAS = new Set(['blog', 'catalogo', 'condiciones', 'aviso-legal', 'privacidad', 'gracias', 'newsletter-gracias', 'newsletter-error', 'enlaces', '404']);
 
-export const temas: Record<string, { principal: string; oscuro: string; suave: string }> = {
-  verde: { principal: '#2f842b', oscuro: '#1b3a1a', suave: '#f0f7ec' },
-  azul: { principal: '#1f6fb2', oscuro: '#12304d', suave: '#eaf3fb' },
-  terracota: { principal: '#b5532f', oscuro: '#4a2214', suave: '#fbf0ea' },
+export const temas: Record<string, { principal: string; oscuro: string; suave: string; fondo: string; texto: string; acento: string }> = {
+  verde: { principal: '#2f842b', oscuro: '#1b3a1a', suave: '#f0f7ec', fondo: '#ffffff', texto: '#222222', acento: '#b98d45' },
+  azul: { principal: '#1f6fb2', oscuro: '#12304d', suave: '#eaf3fb', fondo: '#ffffff', texto: '#222222', acento: '#b98d45' },
+  terracota: { principal: '#b5532f', oscuro: '#4a2214', suave: '#fbf0ea', fondo: '#ffffff', texto: '#222222', acento: '#b98d45' },
+  'gris-oscuro': { principal: '#3f3f46', oscuro: '#343330', suave: '#eee9df', fondo: '#f7f4ec', texto: '#3b3935', acento: '#c6a46a' },
+  oliva: { principal: '#68704f', oscuro: '#30332b', suave: '#eeece2', fondo: '#f7f5ef', texto: '#393b34', acento: '#a5a58a' },
 };
 
-export const estilos = ['clasico', 'moderno', 'editorial'];
+export const estilos = ['clasico', 'moderno', 'editorial', 'arquitectonico'];
 
 const projectId = import.meta.env.PUBLIC_SANITY_PROJECT_ID ?? 'i30r0omv';
 const dataset = import.meta.env.PUBLIC_SANITY_DATASET ?? 'production';
@@ -288,7 +290,14 @@ function desdeArchivo(): Contenido {
 }
 
 export async function getContenido(): Promise<Contenido> {
-  return projectId ? desdeSanity() : desdeArchivo();
+  if (!projectId) return desdeArchivo();
+
+  try {
+    return await desdeSanity();
+  } catch {
+    console.warn('Sanity no está disponible; se usará el contenido local de ejemplo.');
+    return desdeArchivo();
+  }
 }
 
 // Entradas del blog, de la más reciente a la más antigua.

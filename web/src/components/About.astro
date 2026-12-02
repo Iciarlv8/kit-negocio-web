@@ -6,9 +6,18 @@ const { sobre } = c;
 {sobre.mostrar && (
   <section class="alt" id="sobre">
     <div class="contenedor">
-      <h2>{sobre.titulo}</h2>
-      <p>{sobre.texto}</p>
-      {sobre.puntos.length > 0 && <ul>{sobre.puntos.map((p) => <li>{p}</li>)}</ul>}
+      <div class="sobre-contenido">
+        <div>
+          <h2>{sobre.titulo}</h2>
+          <p>{sobre.texto}</p>
+          {sobre.puntos.length > 0 && <ul>{sobre.puntos.map((p) => <li>{p}</li>)}</ul>}
+        </div>
+        <img src="/imagenes/escena-3.webp" alt="Interior luminoso con una planta de olivo en una maceta" loading="lazy" width="800" height="500" />
+      </div>
+      <div class="inspiracion-visual">
+        <img src="/imagenes/escena-5.webp" alt="Vela y libros en un rincón de lectura" loading="lazy" width="800" height="500" />
+        <p>Referencias visuales para la propuesta de marca.</p>
+      </div>
     </div>
   </section>
 )}

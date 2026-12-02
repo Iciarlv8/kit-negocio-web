@@ -12,6 +12,7 @@ export async function getStaticPaths() {
   return c.blog.entradas.map((entrada) => ({ params: { slug: entrada.slug }, props: { entrada } }));
 }
 const { entrada: e } = Astro.props;
+const imagenEntrada = e.imagen || '/imagenes/escena-6.webp';
 const formato = { day: 'numeric', month: 'long', year: 'numeric' } as const;
 const fecha = new Date(e.fecha).toLocaleDateString('es-ES', formato);
 const actualizada = e.actualizada && e.actualizada !== e.fecha ? new Date(e.actualizada).toLocaleDateString('es-ES', formato) : '';
@@ -22,8 +23,8 @@ const urlPagina = new URL(`/blog/${e.slug}`, Astro.site).href;
   titulo={e.seoTitulo || `${e.titulo} | Blog`}
   descripcion={e.seoDescripcion || e.resumen}
   tipo="article"
-  imagen={e.imagen}
-  imagenAlt={e.alt}
+  imagen={imagenEntrada}
+  imagenAlt={e.alt || 'Cuaderno y bolígrafo sobre una mesa de trabajo'}
   noindex={e.noindex}
   fechaPublicacion={e.fecha}
   fechaModificacion={e.actualizada || e.fecha}
@@ -47,7 +48,7 @@ const urlPagina = new URL(`/blog/${e.slug}`, Astro.site).href;
         <strong>En resumen:</strong> {e.respuestaDirecta}
       </aside>
     )}
-    {e.imagen && <img src={e.imagen} alt={e.alt ?? ""} width="800" height="450" />}
+    <img src={imagenEntrada} alt={e.alt || 'Cuaderno y bolígrafo sobre una mesa de trabajo'} width="800" height="450" />
     <div class="texto-libre" set:html={e.cuerpoHtml} />
     {e.galeria.length > 0 && (
       <section class="galeria-entrada" aria-label="Galería de imágenes">

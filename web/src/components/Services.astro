@@ -2,14 +2,20 @@
 import { getContenido } from '../lib/contenido';
 const c = await getContenido();
 const servicios = [...c.servicios].sort((a, b) => a.orden - b.orden);
+const imagenesServicio = [
+  { src: '/imagenes/escena-1.webp', alt: 'Mesa de trabajo con portátil y cuaderno' },
+  { src: '/imagenes/escena-4.webp', alt: 'Móvil con una cuadrícula de publicaciones visuales' },
+  { src: '/imagenes/escena-6.webp', alt: 'Cuaderno y bolígrafo sobre una mesa de trabajo' },
+];
 ---
 {servicios.length > 0 && (
   <section id="servicios">
     <div class="contenedor">
       <h2>Servicios</h2>
       <div class="tarjetas">
-        {servicios.map((s) => (
+        {servicios.map((s, i) => (
           <article class="tarjeta">
+            {imagenesServicio[i % imagenesServicio.length] && <img class="servicio-imagen" src={imagenesServicio[i % imagenesServicio.length].src} alt={imagenesServicio[i % imagenesServicio.length].alt} loading="lazy" width="800" height="500" />}
             <h3>{s.nombre}</h3>
             <p>{s.descripcion}</p>
             {s.precio && <p class="precio">{s.precio}</p>}
