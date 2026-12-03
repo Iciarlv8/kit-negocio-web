@@ -23,7 +23,7 @@
 [data-estilo="editorial"] .portada p { font-size: 1.15rem; }
 
 /* Botones rectos y en mayúsculas pequeñas */
-[data-estilo="editorial"] .boton { border-radius: 0; border-color: var(--acento); text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; padding: .9rem 1.6rem; }
+[data-estilo="editorial"] .boton { border-radius: .3rem; border-color: var(--acento); text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; padding: .9rem 1.6rem; }
 [data-estilo="editorial"] .compartir { border-color: var(--oscuro); }
 [data-estilo="editorial"] .compartir-btn { border-radius: 0; border-color: var(--oscuro); color: var(--oscuro); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; }
 
@@ -33,7 +33,7 @@
 [data-estilo="editorial"] .entrada { border: 0; border-radius: 0; }
 [data-estilo="editorial"] .entrada .cuerpo { padding: 1rem 0 0; }
 [data-estilo="editorial"] .entrada img, [data-estilo="editorial"] .articulo img, [data-estilo="editorial"] .texto-libre img { border-radius: 0; }
-[data-estilo="editorial"] input:not([type=checkbox]), [data-estilo="editorial"] textarea { border-radius: 0; border-color: var(--oscuro); }
+[data-estilo="editorial"] input:not([type=checkbox]), [data-estilo="editorial"] textarea, [data-estilo="editorial"] select { border-radius: 0; border-color: var(--oscuro); }
 [data-estilo="editorial"] details { border-color: var(--oscuro); }
 
 /* Pie de página claro, con la navegación completa */
@@ -47,3 +47,36 @@
   @keyframes aparece { from { opacity: 0; } to { opacity: 1; } }
 }
 [data-estilo="editorial"] header nav { text-align: center; }
+
+/* Paleta cálida y composición sobria para la marca de social media. */
+[data-estilo="editorial"] body { letter-spacing: .005em; }
+[data-estilo="editorial"] .contenedor { max-width: 72rem; }
+[data-estilo="editorial"] header { border-color: var(--acento); }
+[data-estilo="editorial"] .marca { max-width: 100%; font-size: clamp(1.05rem, 2.4vw, 1.45rem); text-align: center; }
+[data-estilo="editorial"] .portada { padding: clamp(3rem, 8vw, 7rem) 0; }
+[data-estilo="editorial"] .portada .contenedor { gap: clamp(2rem, 6vw, 5rem); }
+[data-estilo="editorial"] .portada h1 { max-width: 12ch; font-size: clamp(2.6rem, 7vw, 5rem); }
+[data-estilo="editorial"] .portada p { max-width: 36rem; }
+[data-estilo="editorial"] .portada img { aspect-ratio: 4 / 5; }
+[data-estilo="editorial"] .tarjeta { border-color: var(--acento); }
+[data-estilo="editorial"] .tarjeta h3 { font-size: 1.6rem; }
+[data-estilo="editorial"] .boton { background: var(--principal); color: var(--fondo); border-color: var(--principal); }
+[data-estilo="editorial"] .boton:hover { background: var(--oscuro); border-color: var(--oscuro); }
+[data-estilo="editorial"] .boton.secundario { color: var(--oscuro); background: transparent; border-color: var(--acento); }
+[data-estilo="editorial"] .alt { background: var(--suave); border-color: var(--acento); }
+[data-estilo="editorial"] input:not([type=checkbox]), [data-estilo="editorial"] textarea, [data-estilo="editorial"] select { background: var(--fondo); color: var(--texto); padding: .8rem; }
+[data-estilo="editorial"] footer { background: var(--fondo); }
+@media (max-width: 47.99rem) {
+  [data-estilo="editorial"] header nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem .8rem; }
+  [data-estilo="editorial"] header nav a { margin: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-estilo="editorial"] .boton,
+  [data-estilo="editorial"] .tarjeta { transition: background-color .25s ease, border-color .25s ease, color .25s ease, transform .3s ease; }
+  [data-estilo="editorial"] .tarjeta:hover { transform: translateY(-2px); }
+  [data-estilo="editorial"] .tarjetas .tarjeta { animation: editorial-aparece .65s ease both; }
+  [data-estilo="editorial"] .tarjetas .tarjeta:nth-child(2) { animation-delay: .08s; }
+  [data-estilo="editorial"] .tarjetas .tarjeta:nth-child(3) { animation-delay: .16s; }
+  [data-estilo="editorial"] .tarjetas .tarjeta:nth-child(4) { animation-delay: .24s; }
+  @keyframes editorial-aparece { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+}

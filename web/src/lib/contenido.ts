@@ -1,6 +1,6 @@
 // Única puerta de entrada al contenido de la web.
 // Si hay un proyecto de Sanity configurado, lee de ahí al compilar;
-// si no, usa el archivo local src/data/negocio.json (datos de ejemplo).
+// si no, usa el archivo local src/data/negocio.json.
 import { createClient } from '@sanity/client';
 import datos from '../data/negocio.json';
 import { optimizada } from './imagenes';
@@ -63,6 +63,7 @@ export const temas: Record<string, { principal: string; oscuro: string; suave: s
   terracota: { principal: '#b5532f', oscuro: '#4a2214', suave: '#fbf0ea', fondo: '#ffffff', texto: '#222222', acento: '#b98d45' },
   'gris-oscuro': { principal: '#3f3f46', oscuro: '#343330', suave: '#eee9df', fondo: '#f7f4ec', texto: '#3b3935', acento: '#c6a46a' },
   oliva: { principal: '#68704f', oscuro: '#30332b', suave: '#eeece2', fondo: '#f7f5ef', texto: '#393b34', acento: '#a5a58a' },
+  marfil: { principal: '#68735B', oscuro: '#40362F', suave: '#DCD2C5', fondo: '#F7F5F0', texto: '#40362F', acento: '#A99A8B' },
 };
 
 export const estilos = ['clasico', 'moderno', 'editorial', 'arquitectonico'];
@@ -243,7 +244,7 @@ async function desdeSanity(): Promise<Contenido> {
   const r = await cliente.fetch(consulta);
   // Si el dataset todavía no tiene el singleton principal, conserva la web visible con el contenido local.
   if (!r?.negocio) return desdeArchivo();
-  // Si falta un apartado en el panel, se usa el de ejemplo para que la web nunca se rompa
+  // Si falta un apartado en el panel, se usa el valor local para que la web nunca se rompa
   return {
     ...datos,
     esEjemplo: false,
@@ -276,7 +277,7 @@ async function desdeSanity(): Promise<Contenido> {
   } as Contenido;
 }
 
-// Datos de ejemplo: los párrafos de negocio.json pasan a HTML y no hay secciones extra
+// Los párrafos de negocio.json pasan a HTML y no hay secciones extra
 function desdeArchivo(): Contenido {
   return {
     ...datos,
@@ -295,7 +296,7 @@ export async function getContenido(): Promise<Contenido> {
   try {
     return await desdeSanity();
   } catch {
-    console.warn('Sanity no está disponible; se usará el contenido local de ejemplo.');
+    console.warn('Sanity no está disponible; se usará el contenido local.');
     return desdeArchivo();
   }
 }

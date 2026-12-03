@@ -1,14 +1,14 @@
 {
-  "_aviso": "PROYECTO ACADÉMICO. Propuesta de servicio en fase de definición; no representa un negocio activo ni resultados comprobados.",
-  "esEjemplo": true,
+  "_aviso": "Proyecto real. Paquetes y datos de contacto pendientes de completar.",
+  "esEjemplo": false,
   "negocio": {
-    "nombre": "Community manager para bienestar y belleza",
-    "descripcion": "Propuesta académica de agencia de community management para negocios de bienestar y belleza en Madrid.",
+    "nombre": "RICCA STUDIO",
+    "descripcion": "Creación de contenido, gestión de comunidades y conexiones entre marcas.",
     "tipoNegocio": "ProfessionalService",
     "telefono": "",
     "email": "",
     "whatsapp": "",
-    "zona": "Madrid",
+    "zona": "Madrid y online según el paquete de servicios",
     "horario": "",
     "instagram": "",
     "youtube": "",
@@ -16,49 +16,55 @@
     "facebook": "",
     "otraRedNombre": "",
     "otraRed": "",
-    "tema": "oliva",
-    "estilo": "arquitectonico"
+    "tema": "marfil",
+    "estilo": "editorial"
   },
   "portada": {
-    "titular": "Gestión de redes sociales para bienestar y belleza",
-    "presentacion": "Una propuesta de agencia de community management para negocios de bienestar y belleza en Madrid. Incluye planificación de contenidos, creación de publicaciones y gestión de la comunidad; el alcance concreto está por definir.",
-    "textoBoton": "",
-    "imagen": "/imagenes/escena-2.webp",
-    "alt": "Mujer trabajando con su portátil en un espacio de trabajo cálido"
+    "titular": "Creamos contenido. Conectamos marcas. Generamos oportunidades",
+    "presentacion": "Estrategia digital, contenido creativo y colaboraciones para marcas que quieren destacar.",
+    "textoBoton": "Cuéntame tu proyecto",
+    "imagen": "",
+    "alt": ""
   },
   "servicios": [
     {
       "orden": 1,
-      "nombre": "Plan de contenidos",
-      "descripcion": "Organización de temas y publicaciones para que la comunicación del negocio tenga un rumbo claro. La frecuencia y los canales se definirían con cada proyecto.",
-      "precio": "Por definir"
+      "nombre": "Social\u00a0Media Management",
+      "descripcion": "Estrategia y planificación de contenidos, gestión de Instagram y otras redes, creación de publicaciones, reels y stories, redacción de copies, calendario editorial y gestión de comunidad.",
+      "precio": ""
     },
     {
       "orden": 2,
-      "nombre": "Creación de publicaciones",
-      "descripcion": "Propuesta de creación de textos y piezas visuales para redes, adaptadas a la identidad y los servicios del negocio. Los formatos incluidos están por definir.",
-      "precio": "Por definir"
+      "nombre": "UGC Content Creation",
+      "descripcion": "Vídeos UGC y lifestyle, fotografía de producto, unboxings, demostraciones, rutinas y experiencias. Contenido con rostro o sin rostro, según las necesidades de cada marca.",
+      "precio": ""
     },
     {
       "orden": 3,
-      "nombre": "Gestión de comunidad",
-      "descripcion": "Propuesta de apoyo para organizar respuestas e interacción en redes sociales. Los horarios y límites de atención se acordarían antes de cada proyecto.",
-      "precio": "Por definir"
+      "nombre": "Influencer Marketing",
+      "descripcion": "Búsqueda y selección de creadores, contacto y negociación, coordinación de colaboraciones, gestión de presupuestos y campañas, y seguimiento de resultados.",
+      "precio": ""
+    },
+    {
+      "orden": 4,
+      "nombre": "Brand Collaborations & PR",
+      "descripcion": "Búsqueda de marcas compatibles, propuestas de colaboración, acciones conjuntas, relaciones públicas y alianzas estratégicas para impulsar visibilidad y reconocimiento.",
+      "precio": ""
     }
   ],
   "sobre": {
     "mostrar": true,
-    "titulo": "Una propuesta de agencia en fase de definición",
-    "texto": "El proyecto plantea un servicio de community management para negocios de bienestar y belleza en Madrid. La oferta, los procesos y la capacidad de atención todavía se están definiendo; esta web presenta el concepto, no una agencia en funcionamiento.",
+    "titulo": "Una presencia de marca, desde la idea hasta la conexión",
+    "texto": "Contenido, estrategia social, creadores y colaboraciones pueden formar parte de una misma conversación de marca. Los servicios se plantean según cada proyecto y el paquete elegido.",
     "puntos": [
-      "Ámbito propuesto: Madrid",
-      "Público provisional: negocios de bienestar y belleza",
-      "Servicios, demanda y capacidad de ejecución pendientes de validar"
+      "Estrategia y planificación de contenidos",
+      "Creación audiovisual para marcas",
+      "Gestión de campañas y colaboraciones"
     ]
   },
   "resenas": {
     "mostrar": false,
-    "titulo": "Lo que dicen nuestros clientes",
+    "titulo": "Opiniones",
     "texto": "Valoraciones verificables en nuestros perfiles públicos.",
     "urlDejarResena": "",
     "textoBotonResena": "Dejar una reseña",
@@ -67,21 +73,21 @@
   },
   "preguntas": [
     {
-      "pregunta": "¿Para quién está pensada esta propuesta?",
-      "respuesta": "Para negocios de bienestar y belleza de Madrid que quieran organizar mejor sus contenidos en redes sociales. El público y el alcance siguen en fase de validación."
+      "pregunta": "¿Para quién son estos servicios?",
+      "respuesta": "Para marcas y pequeños negocios que buscan apoyo en redes sociales, creación de contenido o colaboraciones con creadores y otras marcas."
     },
     {
-      "pregunta": "¿Qué incluiría el servicio de community management?",
-      "respuesta": "La propuesta contempla planificar contenidos, preparar publicaciones y apoyar la gestión de la comunidad. Canales, frecuencia, tareas y tiempos de respuesta están por definir."
+      "pregunta": "¿Trabajas solo en Madrid?",
+      "respuesta": "La zona de trabajo es Madrid y también se ofrecen servicios online, según el paquete contratado."
     },
     {
-      "pregunta": "¿Se puede contratar ahora?",
-      "respuesta": "No. Es un proyecto académico en fase de definición y todavía no acepta clientes ni solicitudes de contratación."
+      "pregunta": "¿Cómo puedo consultar un servicio?",
+      "respuesta": "Cuéntame qué necesita tu marca a través del formulario de contacto. Los detalles se concretan según el proyecto y el paquete de servicios."
     }
   ],
   "contacto": {
-    "texto": "Esta web presenta el concepto académico de una agencia. El servicio aún no está disponible y este formulario no recibe solicitudes de contratación.",
-    "mostrarFormulario": false
+    "texto": "Cuéntame qué necesita tu marca y qué servicio te interesa. La disponibilidad y el alcance se concretan según cada proyecto.",
+    "mostrarFormulario": true
   },
   "newsletter": {
     "mostrar": false,
@@ -120,8 +126,8 @@
     "diasMaximos": 60
   },
   "buscadores": {
-    "titulo": "Community manager para bienestar y belleza en Madrid",
-    "descripcion": "Concepto académico de agencia de community management: planificación, publicaciones y gestión de comunidad para negocios de bienestar y belleza en Madrid.",
+    "titulo": "RICCA STUDIO | Social\u00a0Media, UGC e Influencer Marketing",
+    "descripcion": "Gestión de redes sociales, creación de contenido UGC, campañas con creadores y colaboraciones de marca en Madrid y online.",
     "publicarLlmsTxt": false,
     "searchConsole": "",
     "ga4": "",
@@ -158,8 +164,8 @@
   },
   "enlaces": {
     "mostrar": false,
-    "titulo": "Community manager para bienestar y belleza",
-    "bio": "Propuesta académica de agencia de community management para negocios de bienestar y belleza en Madrid.",
+    "titulo": "RICCA STUDIO",
+    "bio": "Creación de contenido, gestión de comunidades y conexiones entre marcas. Madrid y online según el servicio.",
     "imagen": "",
     "alt": "",
     "botones": [],

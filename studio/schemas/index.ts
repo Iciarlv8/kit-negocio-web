@@ -113,7 +113,7 @@ const negocio = defineType({
     url('otraRed', 'Otra red: enlace'),
     defineField({
       name: 'tema', title: 'Colores de la web', type: 'string', initialValue: 'oliva',
-      options: { list: [{ title: 'Verde', value: 'verde' }, { title: 'Azul', value: 'azul' }, { title: 'Terracota', value: 'terracota' }, { title: 'Gris oscuro', value: 'gris-oscuro' }, { title: 'Verde oliva (Olive Green)', value: 'oliva' }], layout: 'radio' },
+      options: { list: [{ title: 'Verde', value: 'verde' }, { title: 'Azul', value: 'azul' }, { title: 'Terracota', value: 'terracota' }, { title: 'Gris oscuro', value: 'gris-oscuro' }, { title: 'Verde oliva (Olive Green)', value: 'oliva' }, { title: 'Marfil, arena, topo y oliva', value: 'marfil' }], layout: 'radio' },
     }),
     defineField({
       name: 'estilo', title: 'Estilo de la web', type: 'string', initialValue: 'arquitectonico',

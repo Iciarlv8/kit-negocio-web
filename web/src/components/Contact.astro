@@ -22,6 +22,16 @@ const { contacto, negocio } = c;
         <label>Nombre <input name="nombre" required autocomplete="name" /></label>
         <label>Email <input type="email" name="email" required autocomplete="email" /></label>
         <label>Teléfono (opcional) <input type="tel" name="telefono" autocomplete="tel" /></label>
+        <label>Servicio de interés
+          <select name="servicio" required>
+            <option value="" disabled selected>Selecciona un servicio</option>
+            <option>Gestión de redes sociales</option>
+            <option>Creación de contenido UGC</option>
+            <option>Campañas de Influencer Marketing</option>
+            <option>Colaboraciones y relaciones públicas</option>
+            <option>Otro</option>
+          </select>
+        </label>
         <label>¿En qué podemos ayudarte? <textarea name="mensaje" rows="4" required></textarea></label>
         <label class="check"><input type="checkbox" name="privacidad" required />
           <span>He leído la <a href="/privacidad">política de privacidad</a>.</span></label>
